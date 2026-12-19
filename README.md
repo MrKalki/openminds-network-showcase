@@ -2,17 +2,26 @@
 
 OpenMinds Network is a community for meeting people beyond your usual circles, asking questions you care about, and continuing the conversation through posts and messages.
 
-[Visit OpenMinds Network](https://www.connectopenminds.com/) · [Why OpenMinds?](https://www.connectopenminds.com/why) · [View membership](https://www.connectopenminds.com/#membership)
-
-## Screenshots
-
-### Homepage
+[Visit OpenMinds Network](https://www.connectopenminds.com/) · [Why OpenMinds?](https://www.connectopenminds.com/why) · [View membership](https://www.connectopenminds.com/why#membership-help) · [Join](https://www.connectopenminds.com/register?account=personal)
 
 ![OpenMinds Network homepage with a ring of portraits around the words A network of minds](screenshots/home.jpg)
 
-### Why OpenMinds?
+## What you can do
 
-![Why OpenMinds page explaining the community's purpose](screenshots/about.jpg)
+- **Discover people and topics.** Search for a topic you care about, visit profiles, and follow people whose posts you want to see again.
+- **Share what you’re working through.** Ask a question, post an update or photo, or run a poll. Save posts and reply to start a discussion.
+- **Keep in touch.** See posts from people you follow in Following and continue a one-to-one conversation in Messages.
+- **Get started.** Create an account and review the trial and membership options on the public site.
+
+## Public tour
+
+| Why OpenMinds? | Taking part |
+| --- | --- |
+| [![Why OpenMinds page explaining the community’s purpose](screenshots/about.jpg)](https://www.connectopenminds.com/why) | [![Public guide to searching, saving posts, following people and messaging](screenshots/taking-part.jpg)](https://www.connectopenminds.com/why#taking-part) |
+
+| Membership | Create an account |
+| --- | --- |
+| [![Public membership information and plan options](screenshots/membership.jpg)](https://www.connectopenminds.com/why#membership-help) | [![Empty registration form with the Google sign-up option](screenshots/join.jpg)](https://www.connectopenminds.com/register?account=personal) |
 
 ## Contact
 
